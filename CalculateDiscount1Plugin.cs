@@ -4,6 +4,6 @@ public class CalculateDiscountPlugin
 {
     public void Execute()
     {
-        Console.WriteLine("Discount Calculated");
+        Console.WriteLine("10 % Discount Calculated");
     }
 }
